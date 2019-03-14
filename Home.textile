@@ -1,0 +1,46 @@
+Welcome to the Project1-CS691 wiki!
+
+# **Cultural Collaboration**
+# **Team:**
+Akshata Basrur <br />
+Manjusha Jagtap <br />
+Pinak Honmode <br />
+Sanket Chordiya <br />
+Sagar Muthireddy <br /> <br />
+<a href = "https://drive.google.com/file/d/12jniZggDLy_9GgjQU2jA00pqGjXU_1Ex/view?usp=sharing"> Team Photo </a>
+
+# **Project**
+
+Welcome to Cultural Collaboration! We have seen people of connecting people of same origin. We thought of a platform to bring everyone together, connecting people of different cultures. We were thinking about taking this on a big scale and implementing this for our college students. Through this project people from campus can connect to each other and showcase their talents and stories by uploading posts. This will not only bring people together, but also create awareness of different culture across the globe, forming a bond of unity in diversity. 
+
+
+# **Presentation:**
+
+<a href = "https://drive.google.com/open?id=1kqL92IDR1QwVfeLa3hWn4fKli7n7sYnn"> Presentation </a>
+
+# **Acceptance Criteria:**
+
+<a href = "https://drive.google.com/open?id=1h1eF8u4JGoVUC_Sb9zAaw-1mMmYBLlfO"> Presentation </a>
+
+# **User Stories**
+
+<a href = "https://drive.google.com/open?id=1-Wvu1_lgCoF4tijizNiI6AP_PJ8JW44e"> Presentation </a>
+
+# **Test Cases**
+
+<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Presentation </a>
+
+# **Product Backlog**
+
+<a href = "https://drive.google.com/open?id=13t-ONNdCAo5EB5G9tz5BIjAHKJ3e4Fky"> Presentation </a>
+
+# **Tools**
+Google Docs, Sheets <br />
+Eclipse <br />
+AWS <br />
+
+# **Programming Languages and Scripts**
+React JS, HTML, CSS <br />
+Python <br />
+AWS <br />
+SQL <br />
