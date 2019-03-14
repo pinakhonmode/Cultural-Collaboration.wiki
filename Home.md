@@ -12,7 +12,7 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 # **Presentation:**
 
-<a href = "https://drive.google.com/open?id=1848JJngCtkCJ3AqR94Z2XrxPAPT1DpgE"> Presentation </a>
+<a href = "https://drive.google.com/open?id=1w1kjkqgQU0Fmh99x4osWV3TfpHLnthhJ"> Presentation </a>
 
 # **Acceptance Criteria**
 
