@@ -14,10 +14,6 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 # **Presentation:**
 
-<a href = "https://drive.google.com/file/d/1ZDusGnWp-5cPmkDrqWKDc9oqhdQE-QNv/view?usp=sharing"> Presentation </a>
-
-# **Presentation:**
-
 <a href = "https://drive.google.com/open?id=1kqL92IDR1QwVfeLa3hWn4fKli7n7sYnn/view?usp=sharing"> Presentation </a>
 
 # **Acceptance Criteria:**
