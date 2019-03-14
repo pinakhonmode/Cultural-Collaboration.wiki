@@ -1,7 +1,5 @@
-Welcome to the Project1-CS691 wiki!
-
 # **Cultural Collaboration**
-# **Team:**
+# **Team Memebers**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
 Pinak Honmode <br />
