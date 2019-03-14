@@ -16,21 +16,21 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 <a href = "https://drive.google.com/open?id=1kqL92IDR1QwVfeLa3hWn4fKli7n7sYnn/view?usp=sharing"> Presentation </a>
 
-# **Acceptance Criteria:**
+# **Acceptance Criteria**
 
-<a href = "https://drive.google.com/open?id=1h1eF8u4JGoVUC_Sb9zAaw-1mMmYBLlfO"> Presentation </a>
+<a href = "https://drive.google.com/open?id=1h1eF8u4JGoVUC_Sb9zAaw-1mMmYBLlfO"> Acceptance Criteria </a>
 
 # **User Stories**
 
-<a href = "https://drive.google.com/open?id=1-Wvu1_lgCoF4tijizNiI6AP_PJ8JW44e"> Presentation </a>
+<a href = "https://drive.google.com/open?id=1-Wvu1_lgCoF4tijizNiI6AP_PJ8JW44e"> User Stories </a>
 
 # **Test Cases**
 
-<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Presentation </a>
+<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Test Cases </a>
 
 # **Product Backlog**
 
-<a href = "https://drive.google.com/open?id=13t-ONNdCAo5EB5G9tz5BIjAHKJ3e4Fky"> Presentation </a>
+<a href = "https://drive.google.com/open?id=13t-ONNdCAo5EB5G9tz5BIjAHKJ3e4Fky"> Product Backlog </a>
 
 # **Tools**
 Google Docs, Sheets <br />
