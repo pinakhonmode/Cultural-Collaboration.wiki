@@ -1,4 +1,3 @@
-# **Cultural Collaboration**
 # **Team Memebers**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
