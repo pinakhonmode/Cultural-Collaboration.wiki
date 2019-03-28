@@ -32,7 +32,7 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 # **Burndown**
 
-<a href = "https://drive.google.com/open?id=1YvgYTLjIuiWIRgXgXTEE9XXBQ19w8NCC"> Burndown </a>
+<a href = "https://drive.google.com/open?id=12SsGO20qG9Si4vNRfTU8Fv2GWgHtEAyj"> Burndown </a>
 
 # **Tools**
 Google Docs, Sheets <br />
