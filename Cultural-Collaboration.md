@@ -12,7 +12,7 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 # **Presentation:**
 
 <a href = "https://drive.google.com/open?id=1ogMZVgd51OYUg0AEuOU_7KLqyCRJj35f"> Presentation I </a> <br />
-<a href = "https://drive.google.com/open?id=1nh0JrohS4Rm1OdCByP0Xnch7yXVc4dd"> Presentation II </a>
+<a href = "https://drive.google.com/open?id=1nh0JrohS4Rm1OdCByP0Xnch7yXVc4dd_"> Presentation II </a>
 
 # **Product Backlog**
 
