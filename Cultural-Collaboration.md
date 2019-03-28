@@ -36,7 +36,7 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 # **Tools**
 Google Docs, Sheets <br />
-Eclipse <br />
+WebStorm <br />
 AWS <br />
 
 # **Programming Languages and Scripts**
