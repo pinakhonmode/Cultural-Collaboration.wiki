@@ -1,5 +1,5 @@
 # **Pictures** 
-![Photograph](https://github.com/pinakhonmode/Project1-CS691/issues/1#issue-441508063) 
+![Image](https://github.com/pinakhonmode/Project1-CS691/issues/1#issue-441508063) 
 
 # **Team Memebers**
 Akshata Basrur <br />
