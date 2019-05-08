@@ -40,7 +40,7 @@ Through this project people from campus can connect to each other and showcase t
 
 # **Acceptance Criteria**
 
-<a href = "https://drive.google.com/open?id=1h1eF8u4JGoVUC_Sb9zAaw-1mMmYBLlfO"> Acceptance Criteria </a>
+<a href = "https://drive.google.com/open?id=1ZQtfKMhHV6ZtBeqoZ3p8Amr2p4NE5kmE"> Acceptance Criteria </a>
 
 # **User Stories**
 
