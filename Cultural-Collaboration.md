@@ -1,3 +1,6 @@
+# **Pictures** 
+<a href = "https://drive.google.com/open?id=1TW_AqT-R1zn5f3qWczjmUuISPzM5s0_e"> Group photo </a> 
+
 # **Team Memebers**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
@@ -32,7 +35,7 @@ Welcome to Cultural Collaboration! We have seen people of connecting people of s
 
 # **Burndown**
 
-<a href = "https://drive.google.com/open?id=12SsGO20qG9Si4vNRfTU8Fv2GWgHtEAyj"> Burndown </a>
+<a href = "https://drive.google.com/open?id=1WJoJXjm9P0WQVr1gN-f8PDwegMKoXO0r"> Burndown </a>
 
 # **Tools**
 Google Docs, Sheets <br />
