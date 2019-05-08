@@ -1,5 +1,5 @@
 # **Pictures** 
-<a href = "![Photograph](https://drive.google.com/open?id=1TW_AqT-R1zn5f3qWczjmUuISPzM5s0_e)"> Group photo </a> 
+![Photograph](https://drive.google.com/open?id=1TW_AqT-R1zn5f3qWczjmUuISPzM5s0_e) 
 
 # **Team Memebers**
 Akshata Basrur <br />
