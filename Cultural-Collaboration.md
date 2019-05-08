@@ -3,7 +3,7 @@
 
 # **Team Members**
 Akshata Basrur <br />
-Manjusha Jagtap <br />
+Manjusha Jagtap : mj82468n@pace.edu <br />
 Pinak Honmode : ph68248n@pace.edu <br />
 Sanket Chordiya : sc46997n@pace.edu <br />
 Sagar Muthireddy <br /> <br />
@@ -16,7 +16,11 @@ We observed that people belonging to the same culture connect easily. We thought
 
 Through this project people from campus can connect to each other and showcase their talents and stories by uploading posts. This will not only bring people together, but also create awareness of different culture across the globe, forming a bond of unity in diversity. 
 
-# **Presentation:**
+# **Architecture and Design
+
+<a href = "https://drive.google.com/open?id=14Q-iFevD1ur7AsTOM6jcthklUub9qRRx"> Research Paper </a>
+
+# **Presentation**
 
 <a href = "https://drive.google.com/open?id=1ULCillWvgA6IEXA6fJlivIAME8mQIbMU"> Presentation I </a> <br />
 <a href = "https://drive.google.com/open?id=1Rv-7LivVCTmhFrLzIHh5SUI-vj7VNMRl"> Presentation II </a> <br />
@@ -25,6 +29,14 @@ Through this project people from campus can connect to each other and showcase t
 # **Product Backlog**
 
 <a href = "https://drive.google.com/open?id=1j-yErsO52veA9Y_DTZx7U7PF2IQU0YmA"> Product Backlog </a>
+
+# **Sprints and Retrospectives**
+<a href = "https://drive.google.com/open?id=1VqTSX902hJfoptrbT3zc2PZr3V6drEUH"> Sprint I </a> <br />
+<a href = "https://drive.google.com/open?id=1JVljzuDUoDZwtp16WDHFghdQatBzt_e7"> Sprint II </a> <br />
+<a href = "https://drive.google.com/open?id=1eAVkeHna4rccZ2WGlxF1VSTlQGgtUDHi"> Sprint III </a> <br />
+<a href = "https://drive.google.com/open?id=1PT769IedCqGGlzVdUPWJ8gJyEzFv3Nbk"> Sprint IV </a>
+
+# **Demo**
 
 # **Acceptance Criteria**
 
@@ -42,13 +54,16 @@ Through this project people from campus can connect to each other and showcase t
 
 <a href = "https://drive.google.com/open?id=1WJoJXjm9P0WQVr1gN-f8PDwegMKoXO0r"> Burndown </a>
 
-# **Tools**
-Google Docs, Sheets <br />
-WebStorm <br />
-AWS <br />
+# **Communication**
 
-# **Programming Languages and Scripts**
+Slack <br />
+Gmail <br />
+In-class meetings
+
+# **Programming Languages, Scripts and Tools**
+
 React JS, HTML, CSS <br />
 Python <br />
-AWS <br />
-SQL <br />
+Firebase <br />
+Google Docs, Sheets <br />
+Git/GitHub 
