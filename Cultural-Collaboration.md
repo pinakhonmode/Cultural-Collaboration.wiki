@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/43593422/57342649-df841680-710d-11e9-9574-af8278ef074a.png)
 
 # **Team Members**
-Akshata Basrur <br />
+Akshata Basrur : ab27376n@pace.edu <br />
 Manjusha Jagtap : mj82468n@pace.edu <br />
 Pinak Honmode : ph68248n@pace.edu <br />
 Sanket Chordiya : sc46997n@pace.edu <br />
