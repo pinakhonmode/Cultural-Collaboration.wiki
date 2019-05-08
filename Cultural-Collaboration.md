@@ -1,7 +1,7 @@
 # **Pictures** 
 ![image](https://user-images.githubusercontent.com/43593422/57342649-df841680-710d-11e9-9574-af8278ef074a.png)
 
-# **Team Memebers**
+# **Team Members**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
 Pinak Honmode <br />
