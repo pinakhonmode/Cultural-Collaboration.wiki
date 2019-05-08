@@ -4,13 +4,13 @@
 # **Team Members**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
-Pinak Honmode <br />
-Sanket Chordiya <br />
+Pinak Honmode : ph68248n@pace.edu <br />
+Sanket Chordiya : sc46997n@pace.edu <br />
 Sagar Muthireddy <br /> <br />
 
-# **Project**
+# **Project Description**
 
-                                    Welcome to Cultural Collaboration!
+                                 Welcome to Cultural Collaboration!
  
 We observed that people belonging to the same culture connect easily. We thought of a platform to bring everyone together also connecting people of different cultures. We were thinking about taking this on a big scale and implementing this for our college students. 
 
