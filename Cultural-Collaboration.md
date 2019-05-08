@@ -10,7 +10,7 @@ Sagar Muthireddy <br /> <br />
 
 # **Project Description**
 
-                                 Welcome to Cultural Collaboration!
+                              Welcome to Cultural Collaboration!
  
 We observed that people belonging to the same culture connect easily. We thought of a platform to bring everyone together also connecting people of different cultures. We were thinking about taking this on a big scale and implementing this for our college students. 
 
