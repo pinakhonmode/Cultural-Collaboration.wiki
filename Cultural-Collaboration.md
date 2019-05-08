@@ -1,6 +1,6 @@
 # **Pictures** 
 <a href = "https://drive.google.com/open?id=1TW_AqT-R1zn5f3qWczjmUuISPzM5s0_e"> Group photo </a> 
-
+<img src = "https://drive.google.com/open?id=1TW_AqT-R1zn5f3qWczjmUuISPzM5s0_e" alt = photos of members height = "300" width = "300">
 # **Team Memebers**
 Akshata Basrur <br />
 Manjusha Jagtap <br />
