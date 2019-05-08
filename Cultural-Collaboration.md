@@ -6,7 +6,7 @@ Akshata Basrur : ab27376n@pace.edu <br />
 Manjusha Jagtap : mj82468n@pace.edu <br />
 Pinak Honmode : ph68248n@pace.edu <br />
 Sanket Chordiya : sc46997n@pace.edu <br />
-Sagar Muthireddy <br /> <br />
+Sagar Muthireddy : sm11157n@pace.edu <br /> <br />
 
 # **Project Description**
 
