@@ -10,7 +10,11 @@ Sagar Muthireddy <br /> <br />
 
 # **Project**
 
-Welcome to Cultural Collaboration! We have seen people of connecting people of same origin. We thought of a platform to bring everyone together, connecting people of different cultures. We were thinking about taking this on a big scale and implementing this for our college students. Through this project people from campus can connect to each other and showcase their talents and stories by uploading posts. This will not only bring people together, but also create awareness of different culture across the globe, forming a bond of unity in diversity. 
+                                    Welcome to Cultural Collaboration!
+ 
+We observed that people belonging to the same culture connect easily. We thought of a platform to bring everyone together also connecting people of different cultures. We were thinking about taking this on a big scale and implementing this for our college students. 
+
+Through this project people from campus can connect to each other and showcase their talents and stories by uploading posts. This will not only bring people together, but also create awareness of different culture across the globe, forming a bond of unity in diversity. 
 
 # **Presentation:**
 
