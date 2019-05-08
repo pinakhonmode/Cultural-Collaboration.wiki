@@ -16,7 +16,7 @@ We observed that people belonging to the same culture connect easily. We thought
 
 Through this project people from campus can connect to each other and showcase their talents and stories by uploading posts. This will not only bring people together, but also create awareness of different culture across the globe, forming a bond of unity in diversity. 
 
-# **Architecture and Design
+# **Architecture and Design**
 
 <a href = "https://drive.google.com/open?id=14Q-iFevD1ur7AsTOM6jcthklUub9qRRx"> Research Paper </a>
 
