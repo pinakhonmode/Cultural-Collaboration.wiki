@@ -20,6 +20,11 @@ Through this project people from campus can connect to each other and showcase t
 
 <a href = "https://drive.google.com/open?id=14Q-iFevD1ur7AsTOM6jcthklUub9qRRx"> Research Paper </a>
 
+# **User Manual
+
+<a href = "https://drive.google.com/open?id=1-ZNCw5Hx1HvN81lg5PzhlzGG4qoc2j4j"> User Manual </a>
+
+
 # **Presentation**
 
 <a href = "https://drive.google.com/open?id=1ULCillWvgA6IEXA6fJlivIAME8mQIbMU"> Presentation I </a> <br />
