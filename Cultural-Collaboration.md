@@ -60,6 +60,9 @@ Through this project people from campus can connect to each other and showcase t
 
 <a href = "https://drive.google.com/open?id=1WJoJXjm9P0WQVr1gN-f8PDwegMKoXO0r"> Burndown </a>
 
+# **Poster**
+<a href = "https://drive.google.com/open?id=1TfjuyAVjRImjJn_vi9iypmgUmnWc818E"> Poster </a>
+
 # **Communication**
 
 Slack <br />
