@@ -29,7 +29,7 @@ Through this project people from campus can connect to each other and showcase t
 
 <a href = "https://drive.google.com/open?id=1ULCillWvgA6IEXA6fJlivIAME8mQIbMU"> Presentation I </a> <br />
 <a href = "https://drive.google.com/open?id=1Rv-7LivVCTmhFrLzIHh5SUI-vj7VNMRl"> Presentation II </a> <br />
-<a href = "https://drive.google.com/open?id=1uxAjCe2VjDx7WRwGZNqrS0E016zLsvFa"> Presentation III </a>
+<a href = "https://drive.google.com/open?id=1-Te2Vjvr1wO9HtmtI5pUeE53D7D1qLFR"> Presentation III </a>
 
 # **Product Backlog**
 
