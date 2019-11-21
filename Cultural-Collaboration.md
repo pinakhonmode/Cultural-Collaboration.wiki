@@ -31,6 +31,9 @@ Through this project people from campus can connect to each other and showcase t
 <a href = "https://drive.google.com/open?id=1ULCillWvgA6IEXA6fJlivIAME8mQIbMU"> Presentation I </a> <br />
 <a href = "https://drive.google.com/open?id=1Rv-7LivVCTmhFrLzIHh5SUI-vj7VNMRl"> Presentation II </a> <br />
 <a href = "https://drive.google.com/open?id=1-j-zqIYv737mAufGfqsA8jQ5bykBJDVT"> Presentation III </a>
+<a href = "https://drive.google.com/open?id=1R_JoY0Vsb6KQlwDpcghF3FnUKKKpBI-o"> Semester II Presentation I </a> <br />
+<a href = "https://drive.google.com/open?id=19x23Ibgk81pAxEQU5qHnHLGu0boow_Ew"> Semester II Presentation II </a>
+
 
 # **Product Backlog**
 
