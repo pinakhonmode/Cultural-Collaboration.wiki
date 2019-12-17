@@ -97,10 +97,8 @@ Through this project people from campus can connect to each other and showcase t
 <a href = "https://drive.google.com/open?id=1WJoJXjm9P0WQVr1gN-f8PDwegMKoXO0r"> Burndown </a><br />
 
                                            Semester II
-<a href = "https://drive.google.com/open?id=1hjivT5nnYuxfIvhOcV4Q_ioy5s40PFJC"> Burndown For Sprint I</a><br />
-<a href = "https://drive.google.com/open?id=1mct3uzniczAzJhAgbsm9pxQabH0XdW_b"> Burndown For Sprint II</a><br />
-<a href = "https://drive.google.com/open?id=12-RArx7fM3wTChupUeO5cTDpnaQ12ej4C"> Burndown For Sprint III</a><br />
-<a href = "https://drive.google.com/open?id=1gEwaFjWLy3g1mQq4sSgC5_VVCb9n0qCX"> Burndown For Sprint IV</a><br />
+<a href = "https://drive.google.com/open?id=1sLuJHHSSIe_WtW97bK9evV_FcMtfoSPW"> Burndown</a><br />
+
 
 # **Source Code**
 
