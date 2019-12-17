@@ -1,6 +1,6 @@
 # **Pictures** 
+![image](https://user-images.githubusercontent.com/43593422/71037439-a83b0680-20ed-11ea-8519-2a90ed29c5e3.jpg)
 
-![Image1](https://drive.google.com/file/d/1d-mahK_dojNAdV8HuKvfeMdejoe26Hqs)
 # **Team Members**
 Akshata Basrur : ab27376n@pace.edu <br />
 Manjusha Jagtap : mj82468n@pace.edu <br />
