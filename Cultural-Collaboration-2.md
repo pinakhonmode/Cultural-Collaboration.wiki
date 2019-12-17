@@ -85,8 +85,11 @@ Through this project people from campus can connect to each other and showcase t
 
 # **Test Cases**
 
-<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Semester I - Test Cases </a> <br/>
-<a href = "https://drive.google.com/open?id=1YQm3lgav80XIYN-iYFUEBW-2OIrl6BNG"> Semester II - Test Cases </a><br/>
+                                           Semester I
+<a href = "https://drive.google.com/open?id=1L1aIjM-RO7YIZJwsZ242oHlTEqadvL-n"> Test Cases </a> <br/>
+
+                                           Semester II
+<a href = "https://drive.google.com/open?id=1YQm3lgav80XIYN-iYFUEBW-2OIrl6BNG"> Test Cases </a><br/>
 
 # **Burndown**
 
