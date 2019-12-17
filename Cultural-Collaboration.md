@@ -1,7 +1,7 @@
 # **Pictures** 
 ![image](https://user-images.githubusercontent.com/43593422/57342649-df841680-710d-11e9-9574-af8278ef074a.png)
 
-![image](https://drive.google.com/open?id=1d-mahK_dojNAdV8HuKvfeMdejoe26Hqs)
+
 
 # **Team Members**
 Akshata Basrur : ab27376n@pace.edu <br />
