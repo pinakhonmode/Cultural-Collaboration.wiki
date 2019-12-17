@@ -41,10 +41,10 @@ Through this project people from campus can connect to each other and showcase t
 
 # **Product Backlog**
                                            Semester I
-<a href = "https://drive.google.com/open?id=1j-yErsO52veA9Y_DTZx7U7PF2IQU0YmA"> Semester I - Product Backlog </a><br />
+<a href = "https://drive.google.com/open?id=1j-yErsO52veA9Y_DTZx7U7PF2IQU0YmA">  Product Backlog </a><br />
 
                                            Semester II
-<a href = "https://drive.google.com/open?id=1omPddDvc9MaAG87d0Vg0T77aDEvX-deT"> Semester II - Product Backlog </a><br />
+<a href = "https://drive.google.com/open?id=1omPddDvc9MaAG87d0Vg0T77aDEvX-deT">  Product Backlog </a><br />
 
 
 # **Sprints and Retrospectives**
